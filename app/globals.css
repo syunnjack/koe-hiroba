@@ -1,0 +1,306 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700;800&display=swap");
+
+:root {
+  --paper: #f2f0e7;
+  --paper-light: #faf9f4;
+  --ink: #153c2e;
+  --ink-deep: #0d2d23;
+  --moss: #62765c;
+  --line: #c9c9b8;
+  --amber: #d9911b;
+  --white: #fffef9;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink-deep);
+  font-family: "Noto Sans JP", sans-serif;
+  line-height: 1.8;
+}
+
+a {
+  color: inherit;
+}
+
+h1, h2 {
+  line-height: 1.35;
+}
+
+.campaign-page {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 0 20px 80px;
+}
+
+.site-header {
+  padding: 24px 0;
+}
+
+.brand {
+  font-weight: 800;
+  font-size: 18px;
+  color: var(--ink);
+}
+
+.campaign-hero {
+  padding: 32px 0 40px;
+  border-bottom: 1px solid var(--line);
+}
+
+.eyebrow {
+  color: var(--amber);
+  font-weight: 800;
+  font-size: 13px;
+  margin: 0 0 10px;
+}
+
+.campaign-hero h1 {
+  font-size: clamp(28px, 5vw, 40px);
+  margin: 0 0 16px;
+}
+
+.lead {
+  font-size: 17px;
+  color: var(--moss);
+  margin: 0 0 12px;
+}
+
+.organizer {
+  font-size: 13px;
+  color: var(--moss);
+  margin: 0 0 24px;
+}
+
+.button.primary {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 10px;
+  background: var(--ink);
+  color: var(--white);
+  font-weight: 800;
+  padding: 14px 26px;
+  text-decoration: none;
+}
+
+.campaign-section {
+  padding: 40px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.campaign-section h2 {
+  font-size: 22px;
+  margin: 0 0 16px;
+}
+
+.asks-list {
+  margin: 0;
+  padding-left: 20px;
+  display: grid;
+  gap: 8px;
+}
+
+/* signature board */
+.signature-board {
+  display: grid;
+  gap: 32px;
+}
+
+.signature-progress-numbers {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  font-size: 15px;
+}
+
+.signature-progress-numbers strong {
+  font-size: 30px;
+  color: var(--ink);
+}
+
+.signature-progress-bar {
+  margin-top: 10px;
+  height: 10px;
+  border-radius: 999px;
+  background: var(--line);
+  overflow: hidden;
+}
+
+.signature-progress-bar span {
+  display: block;
+  height: 100%;
+  background: var(--amber);
+}
+
+.signature-form {
+  display: grid;
+  gap: 14px;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 24px;
+}
+
+.signature-form h2 {
+  margin: 0;
+}
+
+.signature-form label {
+  display: grid;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--moss);
+}
+
+.signature-form input[type="text"],
+.signature-form input:not([type]),
+.signature-form textarea {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 15px;
+  font-family: inherit;
+  background: var(--paper-light);
+}
+
+.signature-form textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+.signature-checkbox {
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+  font-weight: 500;
+}
+
+.signature-honeypot {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.signature-form button {
+  border: none;
+  border-radius: 10px;
+  background: var(--ink);
+  color: var(--white);
+  font-weight: 800;
+  padding: 14px;
+  cursor: pointer;
+}
+
+.signature-form button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+.signature-message {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.signature-message.done {
+  color: var(--moss);
+}
+
+.signature-message.error {
+  color: #a02b36;
+}
+
+.signature-list ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+}
+
+.signature-list li {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 14px 16px;
+}
+
+.signature-entry-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 13px;
+  color: var(--moss);
+}
+
+.signature-list li p {
+  margin: 8px 0 0;
+}
+
+.signature-empty {
+  color: var(--moss);
+  font-size: 14px;
+}
+
+/* share */
+.share-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.share-buttons a,
+.share-buttons button {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--ink);
+  border-radius: 8px;
+  padding: 10px 16px;
+  font-weight: 700;
+  font-size: 13px;
+  text-decoration: none;
+  background: var(--white);
+  cursor: pointer;
+}
+
+/* faq */
+.faq-list {
+  display: grid;
+  gap: 10px;
+}
+
+.faq-list details {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 14px 16px;
+}
+
+.faq-list summary {
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.faq-list p {
+  margin: 10px 0 0;
+  color: var(--moss);
+  font-size: 14px;
+}
+
+.site-footer {
+  padding: 32px 0;
+  color: var(--moss);
+  font-size: 12px;
+}
+
+.site-footer p {
+  margin: 4px 0;
+}
