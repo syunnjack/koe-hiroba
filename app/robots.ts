@@ -6,6 +6,6 @@ export default function robots(): MetadataRoute.Robots {
   return {
     rules: { userAgent: "*", allow: "/" },
     sitemap: "https://syunnjack.github.io/koe-hiroba/sitemap.xml",
-    host: "https://syunnjack.github.io/koe-hiroba",
+    host: "https://syunnjack.github.io/koe-hiroba/",
   }
 }
